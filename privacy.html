@@ -35,116 +35,48 @@
 <p class="updated">Last updated: <time datetime="2026-12-21">2026-12-21</time></p>
 
 <h2>Who we are</h2>
-<p>Kettlecomet is a small video business. Kettlecomet Publisher (“the
-Publisher”) is our internal tool. It uploads videos that Kettlecomet made to Kettlecomet’s own
-YouTube channel.</p>
+
+<p>Kettlecomet is a small video business. Kettlecomet Publisher (“the Publisher”) is our own tool for publishing Kettlecomet’s videos to Kettlecomet’s own YouTube channel. It is not a public app, it is used only by Kettlecomet, and it is not directed at children.</p>
 
 <h2>The Publisher uses YouTube API Services</h2>
-<p>The Publisher uses YouTube API Services to upload videos. By using the Publisher, you agree to
-be bound by the YouTube Terms of Service:
-<a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>.</p>
-<p>Google’s handling of data is covered by the Google Privacy Policy:
-<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
 
-<h2>Who uses it</h2>
-<p>The Publisher is not a public app. Its only user is Kettlecomet’s CEO, who signs in with the
-Google account that manages our channel. It is not meant for anyone else and is not directed at
-children.</p>
+<p>The Publisher uses YouTube API Services. By using the Publisher, you agree to be bound by the YouTube Terms of Service: <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>. Google’s handling of data is covered by the Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
 
 <h2>What we access</h2>
-<ul>
-  <li><strong>One permission only:</strong> “Manage your YouTube videos” (the
-    <code>youtube.upload</code> scope). It lets the Publisher upload a video. The Publisher does
-    not ask to read your channel, your viewers, comments, analytics, contacts or email.</li>
-  <li><strong>A short-lived access token.</strong> It lasts about one hour. The Publisher never
-    asks for or keeps a refresh token, so access ends on its own when the token expires.</li>
-  <li>We never see or store your Google password.</li>
-</ul>
+
+<ul><li>With your permission, the Publisher uses these Google permissions:<ul><li>“Manage your YouTube videos”, to upload our videos;</li><li>“See, edit, and permanently delete your YouTube videos, ratings, comments and captions”, used only to set when our own new videos go public, keep a video private, add captions and one comment to it, and confirm that we are publishing to our own channel. It never deletes videos or comments;</li><li>“View YouTube Analytics reports for your YouTube content”, to read our own channel’s viewing statistics.</li></ul></li><li>It does not ask for revenue reports, contacts or email. We never see or store your Google password.</li></ul>
 
 <h2>What we store, and for how long</h2>
-<ul>
-  <li><strong>The access token:</strong> only for one upload batch, and only inside the upload
-    program while it runs on our CEO’s own computer. It is sent only to Google. It is never put on
-    the clipboard, never written to our files or logs, and never given to our AI tools or to any
-    other company. The program cancels it with Google at the end of each batch, and it stops
-    working within about an hour in any case.</li>
-  <li><strong>Our own upload records:</strong> which of our videos was uploaded, when, the
-    settings we chose (for example “private”), the video’s title, file checksums and our internal
-    approval reference. We do not save YouTube’s responses; we keep only whether each reply
-    matched what we sent.</li>
-  <li><strong>The video ID:</strong> the Publisher does not store the video ID YouTube gives back,
-    in our records or our logs. Once we make a video public, we keep its public web address, as
-    anyone can.</li>
-  <li>We store <strong>no viewer data and no data about anyone other than ourselves.</strong></li>
-</ul>
+
+<ul><li><strong>Sign-in tokens</strong> from Google, which let the Publisher use these permissions without signing in each time. We keep them encrypted on the computer where the Publisher runs, send them only to Google, and delete them when access is removed or no longer needed.</li><li><strong>Our upload records:</strong> which video was uploaded and when, its title, the settings we chose (for example “private” and when it goes public), file checksums, our own reference numbers, and a note that the upload was confirmed. We keep these as business records.</li><li><strong>YouTube identifiers:</strong> we do not keep the IDs YouTube returns for videos, captions or comments. To confirm that it publishes only to our own channel, the Publisher keeps a one-way code derived from our channel’s ID, not the ID itself. Once a video is public, we keep its public web address.</li><li><strong>Viewing statistics</strong> for our own videos, such as views and watch time. We keep them only while we have access, separately from our permanent records. They are totals, not information about individual viewers.</li><li>We store no data about individual viewers or about anyone other than ourselves.</li></ul>
 
 <h2>How we use and share it</h2>
-<p>We use this information only to upload our own videos, to avoid uploading the same video
-twice, and to keep a record of what we published and who approved it.</p>
-<p>We do not sell, rent or share it with anyone, except:</p>
-<ul>
-  <li><strong>YouTube and Google</strong>, which receive the video and its details when we upload;
-    and</li>
-  <li><strong>service providers that host our private records and run our automation for us,
-    including the AI tools that operate it.</strong> We give them this information only so they
-    can provide that service. Under its own terms, Anthropic, which provides our AI tools, may also
-    use what those tools process to improve and develop its services and to check content for
-    safety. We have opted out of its use for model training, but its terms still allow training on
-    content flagged in a safety review.</li>
-</ul>
+
+<p>We use this information only to publish our own videos, add their captions and sources comment, avoid uploading the same video twice, keep a record of what we published, and see how our videos are doing.</p>
+
+<p>We do not sell or rent it. We share it only with:</p>
+
+<ul><li><strong>YouTube and Google</strong>, which receive the video, its details, captions and comment when we publish; and</li><li><strong>service providers</strong> that host our records and run our software, including providers of AI tools. They process it to provide their services and under their own terms, which may allow them to use it to improve those services. We do not give them the sign-in tokens.</li></ul>
 
 <h2>Cookies and your device</h2>
-<p>The Publisher sets no cookies. Its upload program runs only on our CEO’s own computer. There it reads our
-app’s sign-in settings file, opens Google’s sign-in page in the browser, receives Google’s sign-in
-reply, and keeps the access token in its own memory only while it runs. It reads the video files
-it uploads, and it writes our upload records to our records folder on that computer, from where
-they are sent to our private records system. It takes no other information from the computer or
-from your browser.</p>
-<p>The Publisher shows no ads and lets no third party serve content.</p>
+
+<p>The Publisher sets no cookies and shows no ads or third-party content. It runs only on our own computer, where it stores its sign-in information and our records and reads the files it publishes. It collects no other information from your computer or browser.</p>
 
 <h2>Visiting our website</h2>
-<p>When you visit kettlecomet.com, we set no cookies, run no analytics or advertising, and use no
-trackers. The only script that runs on the site is our own: it only animates the pages, and it stores nothing and
-sends nothing anywhere. Cloudflare’s security features can add code of their own to our pages; our
-site’s security settings stop that code from running. We do not collect personal information through the site.</p>
-<p>Two service providers deliver the site for us:</p>
-<ul>
-<li><strong>Cloudflare</strong>, which carries traffic to the site and protects it from attacks; and</li>
-<li><strong>GitHub</strong>, which hosts the site’s files (GitHub Pages).</li>
-</ul>
-<p>To do that, they process each visitor’s IP address and basic request details, such as the page
-requested, the time and the browser type. GitHub states that it logs and stores visitors’ IP
-addresses for security purposes. Cloudflare may set a security cookie: <code>__cf_bm</code>, which expires after 30 minutes of
-inactivity, or, after a security check, <code>cf_clearance</code>, which records that the check was passed. Each provider keeps its records as its own privacy policy
-describes, and we do not control how long. They may process this information outside Canada,
-including in the United States. We may see summary statistics from these services, such as the
-number of visits, and we do not use them to identify anyone.</p>
+
+<p>We do not set cookies, run analytics or advertising, or collect personal information through kettlecomet.com. Service providers that host and protect the site process each visitor’s IP address and basic request details (such as the page, the time and the browser type) to deliver and secure it, and may set a strictly necessary security cookie. They keep these records under their own policies and may process them outside Canada, including in the United States. We may see summary statistics, such as the number of visits, and we do not use them to identify anyone.</p>
 
 <h2>How to remove access</h2>
-<p>You can remove the Publisher’s access at any time on the <strong>Linked apps</strong> page of
-your Google Account:
-<a href="https://myaccount.google.com/linkedapps">https://myaccount.google.com/linkedapps</a>,
-or on Google’s security settings page:
-<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
-If you signed in for a Brand Account, also check that Brand Account’s settings.</p>
-<p>The Publisher does not keep the video IDs or the replies it receives from YouTube, only our own
-note of whether each reply matched what we sent. If access is removed, or you ask us, we delete
-within 7 days anything the Publisher received through that access. Deleting our copy does not
-delete videos or data on YouTube; you manage those in YouTube Studio.</p>
+
+<p>You can remove the Publisher’s access at any time in your Google Account, on the Linked apps page (<a href="https://myaccount.google.com/linkedapps">https://myaccount.google.com/linkedapps</a>) or Google’s security settings page (<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>). If access is removed, or if you ask us, we delete the sign-in tokens and the statistics received through that access within 7 days. Our records of what we published stay. Deleting our copy does not delete anything on YouTube; you manage that in YouTube Studio.</p>
 
 <h2>Your rights and contact</h2>
-<p>You can ask what information we hold about you, ask us to correct it, or ask us to delete it.
-For questions or complaints about the privacy practices of the Publisher or our website, email
-<a href="mailto:privacy@kettlecomet.com"><strong>privacy@kettlecomet.com</strong></a>. Email to
-this address is received in a mailbox hosted by our email service provider and read by our CEO.
-Our email service provider may store and process messages outside Canada, including in the United
-States. If you are not satisfied
-with our answer, you can contact the Office of the Information and Privacy Commissioner of Alberta or the Office of the
-Privacy Commissioner of Canada.</p>
+
+<p>You can ask what personal information we hold about you, and ask us to correct or delete it. Send questions or complaints about the privacy practices of the Publisher or our website to <a href="mailto:privacy@kettlecomet.com"><strong>privacy@kettlecomet.com</strong></a>, which our Privacy Officer answers. You can also ask there for information about our use of service providers outside Canada. Our email provider may store and process messages outside Canada, including in the United States. If you are not satisfied with our answer, you can contact the Office of the Information and Privacy Commissioner of Alberta or the Office of the Privacy Commissioner of Canada.</p>
 
 <h2>Changes</h2>
-<p>If the Publisher starts using data in a new way, we will update this notice and ask our user to
-agree to it again before the change applies.</p>
+
+<p>If the Publisher starts using data in a new way, we will update this notice and ask our user to agree to it again before the change applies.</p>
 
 <footer>
 <p>Kettlecomet</p>
